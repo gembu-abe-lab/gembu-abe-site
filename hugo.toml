@@ -1,0 +1,68 @@
+baseURL = "http://localhost:1313/"
+languageCode = "ja-JP"
+defaultContentLanguage = "ja"
+title = "Gembu Abe | Developmental and Evolutionary Biology"
+theme = "PaperMod"
+
+[params]
+  description = "Developmental and evolutionary biology of vertebrate appendages"
+  defaultTheme = "auto"
+
+[params.profileMode]
+  enabled = true
+  title = "Gembu Abe / 阿部 玄武"
+  subtitle = """
+Developmental and Evolutionary Biology
+
+魚類のヒレを通して、動物の形が生まれ、進化し、
+新たな器官構造として統合される仕組みを研究しています。
+"""
+  imageUrl = "/images/top-image.jpg"
+  imageTitle = "Research on fish fin development and evolution"
+  imageWidth = 480
+  imageHeight = 300
+
+[[params.profileMode.buttons]]
+  name = "Research"
+  url = "/research/"
+
+[[params.profileMode.buttons]]
+  name = "Publications"
+  url = "/publications/"
+
+[[params.profileMode.buttons]]
+  name = "Teaching"
+  url = "/teaching/"
+
+[[params.profileMode.buttons]]
+  name = "Profile"
+  url = "/profile/"
+
+[[params.profileMode.buttons]]
+  name = "Links"
+  url = "/links/"
+
+[[menu.main]]
+  name = "Research"
+  pageRef = "/research"
+  weight = 10
+
+[[menu.main]]
+  name = "Publications"
+  pageRef = "/publications"
+  weight = 20
+
+[[menu.main]]
+  name = "Teaching"
+  pageRef = "/teaching"
+  weight = 30
+
+[[menu.main]]
+  name = "Profile"
+  pageRef = "/profile"
+  weight = 40
+
+[[menu.main]]
+  name = "Links"
+  pageRef = "/links"
+  weight = 50

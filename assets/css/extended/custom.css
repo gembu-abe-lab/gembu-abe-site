@@ -1,0 +1,16 @@
+/* トップページの研究画像 */
+.profile img {
+  width: min(480px, 90vw);
+  height: auto;
+  max-width: 100%;
+  border-radius: 12px;
+}
+
+/* トップページの研究紹介文 */
+.profile .profile_inner > span {
+  display: block;
+  width: min(760px, 90vw);
+  line-height: 1.8;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
