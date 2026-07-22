@@ -1,16 +1,108 @@
-/* トップページの研究画像 */
-.profile img {
-  width: min(480px, 90vw);
-  height: auto;
-  max-width: 100%;
-  border-radius: 12px;
+/* サイト全体の横幅 */
+:root {
+  --main-width: 860px;
+  --nav-width: 1080px;
+  --gap: 24px;
 }
 
-/* トップページの研究紹介文 */
+/* トップページ全体 */
+.profile {
+  min-height: auto;
+  padding: 48px 24px 64px;
+}
+
+/* トップページの中身 */
+.profile .profile_inner {
+  gap: 14px;
+}
+
+/* トップページの研究画像 */
+.profile img {
+  width: min(520px, 88vw);
+  height: auto;
+  max-height: 320px;
+  object-fit: contain;
+  border-radius: 12px;
+  margin-bottom: 6px;
+}
+
+/* 名前 */
+.profile h1 {
+  margin: 4px 0 0;
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  line-height: 1.25;
+}
+
+/* 研究紹介文 */
 .profile .profile_inner > span {
   display: block;
-  width: min(760px, 90vw);
+  width: min(720px, 90vw);
+  margin: 0 auto;
+  font-size: 1.02rem;
   line-height: 1.8;
+  text-align: center;
   white-space: pre-line;
   overflow-wrap: anywhere;
+}
+
+/* ボタン全体 */
+.profile .buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+/* 個々のボタン */
+.profile .button {
+  margin: 0;
+}
+
+/* スマートフォン向け */
+@media screen and (max-width: 600px) {
+  .profile {
+    padding: 28px 16px 44px;
+  }
+
+  .profile img {
+    width: min(440px, 92vw);
+    max-height: 260px;
+  }
+
+  .profile h1 {
+    font-size: 1.9rem;
+  }
+
+  .profile .profile_inner > span {
+    width: 92vw;
+    font-size: 0.96rem;
+    line-height: 1.7;
+  }
+}
+
+/* ヘッダーが2段になる幅では中央揃え */
+@media screen and (max-width: 1250px) {
+  .nav {
+    justify-content: center;
+    text-align: center;
+    padding-top: 10px;
+    padding-bottom: 12px;
+  }
+
+  .logo {
+    flex-basis: 100%;
+    justify-content: center;
+  }
+
+  .logo a {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  #menu {
+    width: 100%;
+    margin-left: 0;
+    justify-content: center;
+  }
 }

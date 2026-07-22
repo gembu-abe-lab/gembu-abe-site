@@ -1,9 +1,11 @@
 +++
-title = "Profile"
+title = "Links"
 draft = false
 +++
 
-## Links
+<!-- ## Links
+
+ -->
 
 - [researchmap](https://researchmap.jp/7000017785)
 - [Google Scholar](https://scholar.google.com/citations?user=zEkxJuYAAAAJ&hl=en)

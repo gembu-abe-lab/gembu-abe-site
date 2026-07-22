@@ -2,18 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Gembu Abe | Developmental and Evolutionary Biology</title>
-    <link>http://localhost:1313/</link>
+    <link>http://localhost:1313/gembu-abe-site/</link>
     <description>Recent content on Gembu Abe | Developmental and Evolutionary Biology</description>
     <generator>Hugo</generator>
     <language>ja-JP</language>
-    <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/gembu-abe-site/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Profile</title>
-      <link>http://localhost:1313/links/</link>
+      <title>Links</title>
+      <link>http://localhost:1313/gembu-abe-site/links/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/links/</guid>
-      <description>&lt;h2 id=&#34;links&#34;&gt;Links&lt;/h2&gt;
-&lt;ul&gt;
+      <guid>http://localhost:1313/gembu-abe-site/links/</guid>
+      <description>&lt;ul&gt;
 &lt;li&gt;&lt;a href=&#34;https://researchmap.jp/7000017785&#34;&gt;researchmap&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href=&#34;https://scholar.google.com/citations?user=zEkxJuYAAAAJ&amp;amp;hl=en&#34;&gt;Google Scholar&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href=&#34;https://orcid.org/0000-0002-9905-8506&#34;&gt;ORCID&lt;/a&gt;&lt;/li&gt;
@@ -22,9 +21,9 @@
     </item>
     <item>
       <title>Profile</title>
-      <link>http://localhost:1313/profile/</link>
+      <link>http://localhost:1313/gembu-abe-site/profile/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/profile/</guid>
+      <guid>http://localhost:1313/gembu-abe-site/profile/</guid>
       <description>&lt;h2 id=&#34;gembu-abe--阿部-玄武&#34;&gt;Gembu Abe / 阿部 玄武&lt;/h2&gt;
 &lt;p&gt;Associate Professor　准教授　&lt;/p&gt;
 &lt;p&gt;Division of Developmental Biology&lt;br&gt;
@@ -55,9 +54,9 @@ Yonago, Tottori, Japan&lt;/p&gt;</description>
     </item>
     <item>
       <title>Publications</title>
-      <link>http://localhost:1313/publications/</link>
+      <link>http://localhost:1313/gembu-abe-site/publications/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/publications/</guid>
+      <guid>http://localhost:1313/gembu-abe-site/publications/</guid>
       <description>&lt;h2 id=&#34;selected-publications&#34;&gt;Selected Publications&lt;/h2&gt;
 &lt;p&gt;代表的な研究成果を掲載しています。&lt;br&gt;
 全業績は、ページ下部のGoogle Scholarおよびresearchmapからご覧いただけます。&lt;/p&gt;
@@ -79,9 +78,9 @@ Abe G et al., 2014, &lt;em&gt;Nature Communications&lt;/em&gt; &lt;strong&gt;5&l
     </item>
     <item>
       <title>Research</title>
-      <link>http://localhost:1313/research/</link>
+      <link>http://localhost:1313/gembu-abe-site/research/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/research/</guid>
+      <guid>http://localhost:1313/gembu-abe-site/research/</guid>
       <description>&lt;h2 id=&#34;research-overview&#34;&gt;Research Overview&lt;/h2&gt;
 &lt;p&gt;動物の体や器官の形は、発生過程における細胞や組織の相互作用によって形成され、進化の中で多様化してきました。&lt;/p&gt;
 &lt;p&gt;私は主に魚類のヒレや脊椎動物の付属肢を研究対象として、発生・進化・再生を結びつけながら、新しい形態が生じ、複数の組織が機能的な器官として統合される仕組みを研究しています。&lt;/p&gt;
@@ -110,9 +109,9 @@ Abe G et al., 2014, &lt;em&gt;Nature Communications&lt;/em&gt; &lt;strong&gt;5&l
     </item>
     <item>
       <title>Teaching</title>
-      <link>http://localhost:1313/teaching/</link>
+      <link>http://localhost:1313/gembu-abe-site/teaching/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/teaching/</guid>
+      <guid>http://localhost:1313/gembu-abe-site/teaching/</guid>
       <description>&lt;h2 id=&#34;teaching&#34;&gt;Teaching&lt;/h2&gt;
 &lt;p&gt;鳥取大学医学部生命科学科において、発生生物学、バイオインフォマティクス、科学文章作成などに関する教育を担当しています。&lt;/p&gt;
 &lt;h2 id=&#34;courses&#34;&gt;Courses&lt;/h2&gt;
