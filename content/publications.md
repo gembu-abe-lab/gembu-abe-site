@@ -14,25 +14,26 @@ draft = false
 
 ### Evolution and Development of Vertebrate Appendages
 
-1. **Multiple gene knockouts in newts reveal novel functions of 5′ Hox genes in limb development along the anterior–posterior and proximal–distal axes**  
+1. [**Multiple gene knockouts in newts reveal novel functions of 5′ Hox genes in limb development along the anterior–posterior and proximal–distal axes**](https://doi.org/10.1002/dvdy.70080)  
    Urakawa K et al., 2025, *Developmental Dynamics*.  
-   [10.1002/dvdy.70080](https://doi.org/10.1002/dvdy.70080).
+   <!-- [10.1002/dvdy.70080](https://doi.org/10.1002/dvdy.70080).-->
+
 
    四肢形成におけるHox遺伝子の役割はマウスで詳しく解析されてきましたが、その機能が四肢動物に広く共通するかは十分に検証されていませんでした。本研究では、イベリアトゲイモリでHox9–Hox12を多重ノックアウトし、後肢形成におけるHox9/10とHox11の異なる役割を明らかにしました。これらの結果は、四肢発生におけるHox遺伝子機能が脊椎動物の進化過程で多様化したことを示しています。
 {{< space >}}
 
-2. **The origin of the bifurcated axial skeletal system in the twin-tail goldfish**  
+2. [**The origin of the bifurcated axial skeletal system in the twin-tail goldfish**](https://doi.org/10.1038/ncomms4360)  
    Abe G et al., 2014, *Nature Communications* **5**, 3360.  
-   [10.1038/ncomms4360](https://doi.org/10.1038/ncomms4360).
+    <!--  [10.1038/ncomms4360](https://doi.org/10.1038/ncomms4360). -->
    
    脊椎動物の尾部骨格は通常、体の正中に形成されます。本研究では、左右に分岐した尾部骨格をもつtwin-tail金魚を解析し、この形態が*chordin*遺伝子の変異による胚の背腹軸形成の変化から生じることを明らかにしました。人工選択の過程で、大規模な形態変化が比較的短期間に成立しうる発生遺伝学的基盤を示した研究です。
 {{< space >}}
 
 ### Developmental Mechanisms of Fish Fins
 
-1. **Developmental independence of median fins from the larval fin fold revises their evolutionary origin**  
+1. [**Developmental independence of median fins from the larval fin fold revises their evolutionary origin**](https://doi.org/10.1038/s41598-022-11180-1)  
    Miyamoto K et al., 2022, *Scientific Reports* **12**, 7521.  
-   [10.1038/s41598-022-11180-1](https://doi.org/10.1038/s41598-022-11180-1).
+  <!--  [10.1038/s41598-022-11180-1](https://doi.org/10.1038/s41598-022-11180-1). -->
 
    ゼブラフィッシュの正中ヒレ形成を細胞動態の観点から再検討し、成体の正中ヒレが幼生期のfin foldの一部が単に残ることで形成されるのではなく、新たに生じたヒレ原基の成長によって形成されることを示しました。魚類正中ヒレの発生過程を明らかにするとともに、その進化的起源に関する従来モデルの見直しを提案した研究です。
 {{< space >}}
