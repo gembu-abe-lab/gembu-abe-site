@@ -58,27 +58,27 @@ Developmental and Evolutionary Biology
 
 [[languages.ja.menus.main]]
   name = "Research"
-  url = "research/"
+  pageRef = "/research"
   weight = 10
 
 [[languages.ja.menus.main]]
   name = "Publications"
-  url = "publications/"
+  pageRef = "/publications"
   weight = 20
 
 [[languages.ja.menus.main]]
   name = "Teaching"
-  url = "teaching/"
+  pageRef = "/teaching"
   weight = 30
 
 [[languages.ja.menus.main]]
   name = "Profile"
-  url = "profile/"
+  pageRef = "/profile"
   weight = 40
 
 [[languages.ja.menus.main]]
   name = "Links"
-  url = "links/"
+  pageRef = "/links"
   weight = 50
 
 # ==================================================
@@ -132,25 +132,25 @@ and how multiple tissues become integrated into novel organ structures.
 
 [[languages.en.menus.main]]
   name = "Research"
-  url = "research/"
+  pageRef = "/research"
   weight = 10
 
 [[languages.en.menus.main]]
   name = "Publications"
-  url = "publications/"
+  pageRef = "/publications"
   weight = 20
 
 [[languages.en.menus.main]]
   name = "Teaching"
-  url = "teaching/"
+  pageRef = "/teaching"
   weight = 30
 
 [[languages.en.menus.main]]
   name = "Profile"
-  url = "profile/"
+  pageRef = "/profile"
   weight = 40
 
 [[languages.en.menus.main]]
   name = "Links"
-  url = "links/"
+  pageRef = "/links"
   weight = 50
