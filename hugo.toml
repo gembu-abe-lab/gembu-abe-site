@@ -110,23 +110,23 @@ and how multiple tissues become integrated into novel organ structures.
 
 [[languages.en.params.profileMode.buttons]]
   name = "Research"
-  url = "/research"
+
 
 [[languages.en.params.profileMode.buttons]]
   name = "Publications"
-  url = "/publications"
+
 
 [[languages.en.params.profileMode.buttons]]
   name = "Teaching"
-  url = "/teaching"
+
 
 [[languages.en.params.profileMode.buttons]]
   name = "Profile"
-  url = "/profile"
+
 
 [[languages.en.params.profileMode.buttons]]
   name = "Links"
-  url = "/links"
+
 
 [languages.en.menus]
 
