@@ -132,25 +132,25 @@ and how multiple tissues become integrated into novel organ structures.
 
 [[languages.en.menus.main]]
   name = "Research"
-  url = "https://gembu-abe-lab.github.io/gembu-abe-site/en/research/"
+  url = "research/"
   weight = 10
 
 [[languages.en.menus.main]]
   name = "Publications"
-  url = "https://gembu-abe-lab.github.io/gembu-abe-site/en/publications/"
+  url = "publications/"
   weight = 20
 
 [[languages.en.menus.main]]
   name = "Teaching"
-  url = "https://gembu-abe-lab.github.io/gembu-abe-site/en/teaching/"
+  url = "teaching/"
   weight = 30
 
 [[languages.en.menus.main]]
   name = "Profile"
-  url = "https://gembu-abe-lab.github.io/gembu-abe-site/en/profile/"
+  url = "profile/"
   weight = 40
 
 [[languages.en.menus.main]]
   name = "Links"
-  url = "https://gembu-abe-lab.github.io/gembu-abe-site/en/links/"
+  url = "links/"
   weight = 50
