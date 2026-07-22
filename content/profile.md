@@ -54,5 +54,5 @@ Division of Developmental Biology
 School of Life Sciences, Faculty of Medicine  
 Tottori University  
 86 Nishi-cho, Yonago, Tottori 683-8503, Japan  
-Phone:+81-859-38-6233
+Phone:+81-859-38-6233 
 e-mail: gembu.abe [at] tottori-u.ac.jp
