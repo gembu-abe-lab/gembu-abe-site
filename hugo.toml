@@ -110,23 +110,23 @@ and how multiple tissues become integrated into novel organ structures.
 
 [[languages.en.params.profileMode.buttons]]
   name = "Research"
-  url = "/gembu-abe-site/en/research/"
+  url = "/research"
 
 [[languages.en.params.profileMode.buttons]]
   name = "Publications"
-  url = "/gembu-abe-site/en/publications/"
+  url = "/publications"
 
 [[languages.en.params.profileMode.buttons]]
   name = "Teaching"
-  url = "/gembu-abe-site/en/teaching/"
+  url = "/teaching"
 
 [[languages.en.params.profileMode.buttons]]
   name = "Profile"
-  url = "/gembu-abe-site/en/profile/"
+  url = "/profile"
 
 [[languages.en.params.profileMode.buttons]]
   name = "Links"
-  url = "/gembu-abe-site/en/links/"
+  url = "/links"
 
 [languages.en.menus]
 
