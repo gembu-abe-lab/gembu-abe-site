@@ -1,4 +1,4 @@
-baseURL = "http://localhost:1313/"
+baseURL = "https://gembucatfever-ux.github.io/gembu-abe-site/"
 languageCode = "ja-JP"
 defaultContentLanguage = "ja"
 title = "Gembu Abe | Developmental and Evolutionary Biology"
@@ -17,52 +17,52 @@ Developmental and Evolutionary Biology
 魚類のヒレを通して、動物の形が生まれ、進化し、
 新たな器官構造として統合される仕組みを研究しています。
 """
-  imageUrl = "/images/top-image.jpg"
+  imageUrl = "images/top-image.jpg"
   imageTitle = "Research on fish fin development and evolution"
   imageWidth = 480
   imageHeight = 300
 
 [[params.profileMode.buttons]]
   name = "Research"
-  url = "/research/"
+  url = "research/"
 
 [[params.profileMode.buttons]]
   name = "Publications"
-  url = "/publications/"
+  url = "publications/"
 
 [[params.profileMode.buttons]]
   name = "Teaching"
-  url = "/teaching/"
+  url = "teaching/"
 
 [[params.profileMode.buttons]]
   name = "Profile"
-  url = "/profile/"
+  url = "profile/"
 
 [[params.profileMode.buttons]]
   name = "Links"
-  url = "/links/"
+  url = "links/"
 
 [[menu.main]]
   name = "Research"
-  pageRef = "/research"
+  pageRef = "research"
   weight = 10
 
 [[menu.main]]
   name = "Publications"
-  pageRef = "/publications"
+  pageRef = "publications"
   weight = 20
 
 [[menu.main]]
   name = "Teaching"
-  pageRef = "/teaching"
+  pageRef = "teaching"
   weight = 30
 
 [[menu.main]]
   name = "Profile"
-  pageRef = "/profile"
+  pageRef = "profile"
   weight = 40
 
 [[menu.main]]
   name = "Links"
-  pageRef = "/links"
+  pageRef = "links"
   weight = 50
