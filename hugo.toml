@@ -1,14 +1,26 @@
 baseURL = "https://gembu-abe-lab.github.io/gembu-abe-site/"
-languageCode = "ja-JP"
 defaultContentLanguage = "ja"
-title = "Gembu Abe | Developmental and Evolutionary Biology"
+defaultContentLanguageInSubdir = false
 theme = "PaperMod"
 
 [params]
-  description = "Developmental and evolutionary biology of vertebrate appendages"
   defaultTheme = "auto"
+  displayFullLangName = true
 
-[params.profileMode]
+# ==================================================
+# Japanese
+# ==================================================
+
+[languages.ja]
+  locale = "ja-JP"
+  label = "日本語"
+  title = "Gembu Abe | Developmental and Evolutionary Biology"
+  weight = 1
+
+[languages.ja.params]
+  description = "魚類付属肢の発生・進化・再生に関する研究"
+
+[languages.ja.params.profileMode]
   enabled = true
   title = "Gembu Abe / 阿部 玄武"
   subtitle = """
@@ -18,51 +30,127 @@ Developmental and Evolutionary Biology
 新たな器官構造として統合される仕組みを研究しています。
 """
   imageUrl = "images/top-image.jpg"
+  imageTitle = "魚類ヒレの発生と進化に関する研究"
+  imageWidth = 480
+  imageHeight = 300
+
+[[languages.ja.params.profileMode.buttons]]
+  name = "Research"
+  url = "research/"
+
+[[languages.ja.params.profileMode.buttons]]
+  name = "Publications"
+  url = "publications/"
+
+[[languages.ja.params.profileMode.buttons]]
+  name = "Teaching"
+  url = "teaching/"
+
+[[languages.ja.params.profileMode.buttons]]
+  name = "Profile"
+  url = "profile/"
+
+[[languages.ja.params.profileMode.buttons]]
+  name = "Links"
+  url = "links/"
+
+[languages.ja.menus]
+
+[[languages.ja.menus.main]]
+  name = "Research"
+  pageRef = "/research"
+  weight = 10
+
+[[languages.ja.menus.main]]
+  name = "Publications"
+  pageRef = "/publications"
+  weight = 20
+
+[[languages.ja.menus.main]]
+  name = "Teaching"
+  pageRef = "/teaching"
+  weight = 30
+
+[[languages.ja.menus.main]]
+  name = "Profile"
+  pageRef = "/profile"
+  weight = 40
+
+[[languages.ja.menus.main]]
+  name = "Links"
+  pageRef = "/links"
+  weight = 50
+
+# ==================================================
+# English
+# ==================================================
+
+[languages.en]
+  locale = "en-US"
+  label = "English"
+  title = "Gembu Abe | Developmental and Evolutionary Biology"
+  weight = 2
+
+[languages.en.params]
+  description = "Research on the development, evolution, and regeneration of vertebrate appendages"
+
+[languages.en.params.profileMode]
+  enabled = true
+  title = "Gembu Abe"
+  subtitle = """
+Developmental and Evolutionary Biology
+
+Using fish fins as a model, I study how animal forms emerge and evolve,
+and how multiple tissues become integrated into novel organ structures.
+"""
+  imageUrl = "images/top-image.jpg"
   imageTitle = "Research on fish fin development and evolution"
   imageWidth = 480
   imageHeight = 300
 
-[[params.profileMode.buttons]]
+[[languages.en.params.profileMode.buttons]]
   name = "Research"
   url = "research/"
 
-[[params.profileMode.buttons]]
+[[languages.en.params.profileMode.buttons]]
   name = "Publications"
   url = "publications/"
 
-[[params.profileMode.buttons]]
+[[languages.en.params.profileMode.buttons]]
   name = "Teaching"
   url = "teaching/"
 
-[[params.profileMode.buttons]]
+[[languages.en.params.profileMode.buttons]]
   name = "Profile"
   url = "profile/"
 
-[[params.profileMode.buttons]]
+[[languages.en.params.profileMode.buttons]]
   name = "Links"
   url = "links/"
 
-[[menu.main]]
+[languages.en.menus]
+
+[[languages.en.menus.main]]
   name = "Research"
-  pageRef = "research"
+  pageRef = "/research"
   weight = 10
 
-[[menu.main]]
+[[languages.en.menus.main]]
   name = "Publications"
-  pageRef = "publications"
+  pageRef = "/publications"
   weight = 20
 
-[[menu.main]]
+[[languages.en.menus.main]]
   name = "Teaching"
-  pageRef = "teaching"
+  pageRef = "/teaching"
   weight = 30
 
-[[menu.main]]
+[[languages.en.menus.main]]
   name = "Profile"
-  pageRef = "profile"
+  pageRef = "/profile"
   weight = 40
 
-[[menu.main]]
+[[languages.en.menus.main]]
   name = "Links"
-  pageRef = "links"
+  pageRef = "/links"
   weight = 50
