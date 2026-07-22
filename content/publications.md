@@ -22,7 +22,13 @@ draft = false
    四肢形成におけるHox遺伝子の役割はマウスで詳しく解析されてきましたが、その機能が四肢動物に広く共通するかは十分に検証されていませんでした。本研究では、イベリアトゲイモリでHox9–Hox12を多重ノックアウトし、後肢形成におけるHox9/10とHox11の異なる役割を明らかにしました。これらの結果は、四肢発生におけるHox遺伝子機能が脊椎動物の進化過程で多様化したことを示しています。
 {{< space >}}
 
-2. [**The origin of the bifurcated axial skeletal system in the twin-tail goldfish**](https://doi.org/10.1038/ncomms4360)  
+2. [**Evolutionary developmental transition from median to paired morphology of vertebrate fins: Perspectives from twin-tail goldfish**](https://doi.org/10.1016/j.ydbio.2016.11.022)  
+   Abe G and Ota KG, 2017, *Developmental Biology* **427**, 251–257. [Review]  
+
+   twin-tail金魚に関する古典的な形態学研究と、*chordin* 変異に基づく発生遺伝学的知見を統合し、正中ヒレの左右分岐と有対ヒレの進化的起源を結びつけて論じた総説です。twin-tailで左右に分かれたヒレ形成可能領域と、有顎脊椎動物の左右の付属肢形成領域が、共通する発生機構をもつ可能性を提示しました。
+{{< space >}}
+
+3. [**The origin of the bifurcated axial skeletal system in the twin-tail goldfish**](https://doi.org/10.1038/ncomms4360)  
    Abe G et al., 2014, *Nature Communications* **5**, 3360.  
     <!--  [10.1038/ncomms4360](https://doi.org/10.1038/ncomms4360). -->
    
@@ -38,13 +44,19 @@ draft = false
    ゼブラフィッシュの正中ヒレ形成を細胞動態の観点から再検討し、成体の正中ヒレが幼生期のfin foldの一部が単に残ることで形成されるのではなく、新たに生じたヒレ原基の成長によって形成されることを示しました。魚類正中ヒレの発生過程を明らかにするとともに、その進化的起源に関する従来モデルの見直しを提案した研究です。
 {{< space >}}
 
-2. [**Function of FGF signaling in the developmental process of the median fin fold in zebrafish**](https://doi.org/10.1016/j.ydbio.2006.12.040).  
+2. [**Pattern of fin rays along the antero-posterior axis based on their connection to distal radials**](https://doi.org/10.1186/s40851-019-0145-z)  
+   Hamada H et al., 2019, *Zoological Letters* **5**, 30.  
+
+   ゼブラフィッシュ胸ヒレの鰭条と遠位担鰭骨の連結様式を詳細に解析し、胸ヒレ骨格が前後軸に沿った三つの領域に区分できることを示しました。また、鰭条数の個体差が主に後方領域に現れることを明らかにしました。さらに、発生過程と *lhx* 遺伝子の発現解析から、鰭条と内骨格の接続パターンが、ヒレ・四肢芽の前後軸パターン形成機構と関連して形成される可能性を提示しました。
+{{< space >}}
+
+3. [**Function of FGF signaling in the developmental process of the median fin fold in zebrafish**](https://doi.org/10.1016/j.ydbio.2006.12.040).  
    Abe G et al., 2007, *Developmental Biology* **304**, (1), 355-366.  
 
    ゼブラフィッシュ胚を用いて、正中ヒレ膜の初期形成におけるFGFシグナルの役割を解析しました。FGFシグナルが正中ヒレ膜の形成過程に必要であることを示し、魚類正中ヒレの発生機構と脊椎動物付属肢形成を比較するための基盤を提示しました。
 {{< space >}}
    
-### Regeneration and Disease Models
+### Fin Regeneration 
 
 1. [**Zebrafish can regenerate endoskeleton in larval pectoral fin but the regenerative ability declines**](https://doi.org/10.1016/j.ydbio.2020.04.010).  
    Yoshida K et al., 2020 *Developmental Biology* **463**, (2) 110-123.  
@@ -53,19 +65,39 @@ draft = false
 {{< space >}}
 
 2. [**Regrowth of zebrafish caudal fin regeneration is determined by the amputated length**](https://doi.org/10.1038/s41598-020-57533-6)  
-   Uemoto T et al., 2019, *Scientific Reports* **10**, 649.  
+   Uemoto T et al., 2020, *Scientific Reports* **10**, 649.  
 
    ゼブラフィッシュの尾ヒレ再生を定量的に解析し、再生の速度と期間が、切断によって失われた鰭条の長さに応じて変化することを示しました。さらに、切断部に残された鰭条の太さなどの構造的条件が、再生する長さの決定に関与しうることを示しました。器官再生が、細胞内の位置情報だけでなく、切断端の物理的環境によって制御される可能性を提示した研究です。
 {{< space >}}
 
-<!-- 
+3. [**Insights regarding skin regeneration in non-amniote vertebrates: Skin regeneration without scar formation and potential step-up to a higher level of regeneration**](https://doi.org/10.1016/j.semcdb.2019.11.014)  
+   Abe G et al., 2020, *Seminars in Cell & Developmental Biology* **100**, 109–121. [Review]  
 
-## Reviews and Book Chapters
+   哺乳類の深い皮膚損傷が瘢痕修復となる一方、魚類や両生類では、真皮や皮膚付属器を含む皮膚が瘢痕を残さず再生することを比較した総説です。ゼブラフィッシュ、アフリカツメガエル、イベリアトゲイモリの実験モデルとしての特徴を整理し、皮膚再生と四肢・器官再生を連続的に捉えることで、高次の再生能力が成立する仕組みを理解するための枠組みを提示しました。
+{{< space >}}
 
-1. **総説・書籍タイトル**  
-   著者名. *書籍名または雑誌名* (年).
 
- -->
+
+## Books, Book Chapters, and Educational Articles
+
+1. [**Evo-Devo of the Fin-to-Limb Transition**](https://doi.org/10.1007/978-3-319-33038-9_193-1)  
+   Tanaka Y, Kudoh H, Abe G, Yonei-Tamura S and Tamura K, 2021, in *Evolutionary Developmental Biology: A Reference Guide*, Springer, pp. 907–920.  
+
+   魚類の有対ヒレから四肢への進化的移行について、比較形態学と発生生物学の知見を統合して解説した分担執筆です。ヒレと四肢に共通する組織構成や発生過程を踏まえつつ、ヒレ芽のapical ectodermal ridgeがapical foldへ伸長する上皮形態変化に着目し、この変化を生み出す細胞形態制御がfin-to-limb transitionを理解する鍵となる可能性を論じています。
+{{< space >}}
+
+2. **サイエンススペシャル「進化発生生物学のアプローチ」**  
+   阿部玄武，2023，『スクエア最新図説生物』，第一学習社，p. 139. [Educational Article]  
+
+   高校生向けの生物資料集において、動物の形態が発生過程の変化を通してどのように進化するのかを探る、進化発生生物学の考え方と研究アプローチを解説しました。遺伝子、発生、形態進化を結びつけて生物の多様性を理解する視点を紹介しています。
+{{< space >}}
+
+3. **脊椎動物の上陸――水面の下でつくり込まれた陸生装備**  
+   矢野十織，阿部玄武，岡部正隆，田村宏治，2018，『動物学の百科事典』第3章「動物の進化」（日本動物学会 編），丸善出版，pp. 162–163. [Book Chapter]  
+
+   脊椎動物の陸上進出に必要となった形態的・生理的特徴について、それらが上陸後に一挙に獲得されたのではなく、水中生活の段階から形成されていたという観点から解説しました。魚類から四肢動物への進化的移行を、比較形態学と進化発生学の視点から紹介しています。
+{{< space >}}
+
 
 ## Complete Publication List
 
