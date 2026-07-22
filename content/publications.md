@@ -37,25 +37,22 @@ draft = false
    ゼブラフィッシュの正中ヒレ形成を細胞動態の観点から再検討し、成体の正中ヒレが幼生期のfin foldの一部が単に残ることで形成されるのではなく、新たに生じたヒレ原基の成長によって形成されることを示しました。魚類正中ヒレの発生過程を明らかにするとともに、その進化的起源に関する従来モデルの見直しを提案した研究です。
 {{< space >}}
 
-2. **Function of FGF signaling in the developmental process of the median fin fold in zebrafish**  
+2. [**Function of FGF signaling in the developmental process of the median fin fold in zebrafish**](https://doi.org/10.1016/j.ydbio.2006.12.040).  
    Abe G et al., 2007, *Developmental Biology* **304**, (1), 355-366.  
-   [10.1016/j.ydbio.2006.12.040](https://doi.org/10.1016/j.ydbio.2006.12.040).
 
    ゼブラフィッシュ胚を用いて、正中ヒレ膜の初期形成におけるFGFシグナルの役割を解析しました。FGFシグナルが正中ヒレ膜の形成過程に必要であることを示し、魚類正中ヒレの発生機構と脊椎動物付属肢形成を比較するための基盤を提示しました。
 {{< space >}}
    
 ### Regeneration and Disease Models
 
-1. **Zebrafish can regenerate endoskeleton in larval pectoral fin but the regenerative ability declines**  
+1. [**Zebrafish can regenerate endoskeleton in larval pectoral fin but the regenerative ability declines**](https://doi.org/10.1016/j.ydbio.2020.04.010).  
    Yoshida K et al., 2020 *Developmental Biology* **463**, (2) 110-123.  
-   [10.1016/j.ydbio.2020.04.010](https://doi.org/10.1016/j.ydbio.2020.04.010).
-
+ 
    魚類の胸ヒレは、私たちの手足に相当する器官です。これまで魚類の胸ヒレ骨格は、哺乳類と同じく再生できないと考えられていました。本研究では、ゼブラフィッシュの幼生期には胸ヒレの骨格を完全に再生できることを初めて示しました。一方で、成長に伴いその能力は失われることが明らかとなりました。この発見により、一つの種の中で再生能力がどのように低下するのかを分子的に解析できる実験系が確立されました。四肢再生研究や加齢性疾患の理解に直結する、重要な成果です。
 {{< space >}}
 
 2. [**Regrowth of zebrafish caudal fin regeneration is determined by the amputated length**](https://doi.org/10.1038/s41598-020-57533-6)  
    Uemoto T et al., 2019, *Scientific Reports* **10**, 649.  
-   [10.1038/s41598-020-57533-6](https://doi.org/10.1038/s41598-020-57533-6).
 
    ゼブラフィッシュの尾ヒレ再生を定量的に解析し、再生の速度と期間が、切断によって失われた鰭条の長さに応じて変化することを示しました。さらに、切断部に残された鰭条の太さなどの構造的条件が、再生する長さの決定に関与しうることを示しました。器官再生が、細胞内の位置情報だけでなく、切断端の物理的環境によって制御される可能性を提示した研究です。
 {{< space >}}
