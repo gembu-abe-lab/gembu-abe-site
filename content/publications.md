@@ -39,7 +39,7 @@ draft = false
 
 2. **Function of FGF signaling in the developmental process of the median fin fold in zebrafish**  
    Abe G et al., 2007, *Developmental BIology* **304**, (1), 355-366.  
-   [10.1016/j.ydbio.2006.12.04](https://doi.org/10.1016/j.ydbio.2006.12.040).
+   [10.1016/j.ydbio.2006.12.040](https://doi.org/10.1016/j.ydbio.2006.12.040).
 
    この研究では、ゼブラフィッシュ胚を用いて、正中膜ヒレ形成過程におけるFGFシグナルの役割を解析しました。FGFシグナルが正中膜ヒレの形成・維持に必要であることを示し、魚類正中ヒレ発生と脊椎動物付属肢形成機構の比較研究の基盤を作りました。
 {{< space >}}
