@@ -26,13 +26,17 @@ theme = "PaperMod"
   subtitle = """
 Developmental and Evolutionary Biology
 
-魚類のヒレを通して、動物の形が生まれ、進化し、
+サカナのヒレを通して、動物の形が生まれ、進化し、
 新たな器官構造として統合される仕組みを研究しています。
 """
   imageUrl = "images/top-image.jpg"
   imageTitle = "魚類ヒレの発生と進化に関する研究"
   imageWidth = 480
   imageHeight = 300
+
+[[languages.ja.params.profileMode.buttons]]
+  name = "News"
+  url = "news/"
 
 [[languages.ja.params.profileMode.buttons]]
   name = "Research"
@@ -55,6 +59,10 @@ Developmental and Evolutionary Biology
   url = "links/"
 
 [languages.ja.menus]
+[[languages.ja.menus.main]]
+  name = "News"
+  pageRef = "/news"
+  weight = 5
 
 [[languages.ja.menus.main]]
   name = "Research"
@@ -109,6 +117,10 @@ and how multiple tissues become integrated into novel organ structures.
   imageHeight = 300
 
 [[languages.en.params.profileMode.buttons]]
+  name = "News"
+  url = "https://gembu-abe-lab.github.io/gembu-abe-site/en/news/"
+
+[[languages.en.params.profileMode.buttons]]
   name = "Research"
   url = "https://gembu-abe-lab.github.io/gembu-abe-site/en/research/"
 
@@ -129,6 +141,10 @@ and how multiple tissues become integrated into novel organ structures.
   url = "https://gembu-abe-lab.github.io/gembu-abe-site/en/links/"
 
 [languages.en.menus]
+[[languages.en.menus.main]]
+  name = "News"
+  url = "news/"
+  weight = 5
 
 [[languages.en.menus.main]]
   name = "Research"

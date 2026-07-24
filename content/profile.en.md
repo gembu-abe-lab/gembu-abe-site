@@ -3,7 +3,9 @@ title = "Profile"
 draft = false
 +++
 
-## Gembu Abe
+## Gembu ABE
+{{< profile-photo src="images/gembu-abe-profile.jpg" alt="Gembu ABE" >}}
+
 
 **Associate Professor**  
 Division of Developmental Biology  

@@ -4,12 +4,9 @@ draft = false
 +++
 
 ## Gembu Abe / 阿部 玄武
+{{< profile-photo src="images/gembu-abe-profile.jpg" alt="阿部玄武" >}}
 
 Associate Professor　准教授　
-
-Division of Developmental Biology  
-School of Life Sciences, Faculty of Medicine  
-Tottori University
 
 鳥取大学医学部 生命科学科 
 機能形態学講座 発生生物学分野において、魚類のヒレや脊椎動物の付属肢を対象とした発生生物学・器官再生・進化発生学研究を行っています。
@@ -54,5 +51,5 @@ Division of Developmental Biology
 School of Life Sciences, Faculty of Medicine  
 Tottori University  
 86 Nishi-cho, Yonago, Tottori 683-8503, Japan  
-Phone:+81-859-38-6233 
+Phone:+81-859-38-6233  
 e-mail: gembu.abe [at] tottori-u.ac.jp
