@@ -216,3 +216,59 @@
     margin-inline-start: 14px;
   }
 }
+
+/* Link and navigation accent color */
+:root {
+  --site-accent: #1967d2;
+}
+
+.dark {
+  --site-accent: #8ab4f8;
+}
+
+/* Links in page content */
+.post-content a {
+  color: var(--site-accent);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.post-content a:hover,
+.post-content a:focus-visible {
+  text-decoration-thickness: 2px;
+}
+
+/* Header navigation: hover and keyboard focus */
+#menu a:hover,
+#menu a:focus-visible {
+  color: var(--site-accent);
+}
+
+/* Header navigation: current page */
+#menu a[aria-current="page"],
+#menu a.active,
+#menu .active {
+  color: var(--site-accent);
+  font-weight: 600;
+  border-bottom: 2px solid currentColor;
+  padding-bottom: 3px;
+}
+
+/* Top-page buttons */
+.profile-mode .button:hover,
+.profile-mode .button:focus-visible {
+  color: var(--site-accent);
+  border-color: var(--site-accent);
+}
+
+/* Selected text */
+::selection {
+  background: #cfe3ff;
+  color: #111;
+}
+
+.dark ::selection {
+  background: #315b88;
+  color: #fff;
+}
