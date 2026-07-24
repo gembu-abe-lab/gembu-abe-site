@@ -14,7 +14,7 @@ theme = "PaperMod"
 [languages.ja]
   locale = "ja-JP"
   label = "日本語"
-  title = "Gembu Abe | Developmental and Evolutionary Biology"
+  title = "Gembu Abe | Fin Morphogenesis"
   weight = 1
 
 [languages.ja.params]
@@ -24,7 +24,7 @@ theme = "PaperMod"
   enabled = true
   title = "Gembu Abe / 阿部 玄武"
   subtitle = """
-Developmental and Evolutionary Biology
+Developmental and Evolutionary Trajectories of Vertebrate Appendages
 
 サカナのヒレを通して、動物の形が生まれ、進化し、
 新たな器官構造として統合される仕組みを研究しています。
@@ -96,7 +96,7 @@ Developmental and Evolutionary Biology
 [languages.en]
   locale = "en-US"
   label = "English"
-  title = "Gembu Abe | Developmental and Evolutionary Biology"
+  title = "Gembu Abe | Fin Morphogenesis"
   weight = 2
 
 [languages.en.params]
@@ -106,7 +106,8 @@ Developmental and Evolutionary Biology
   enabled = true
   title = "Gembu Abe"
   subtitle = """
-Developmental and Evolutionary Biology
+Fish Fin Morphogenesis
+Tracing the Development and Evolution of Vertebrate Appendages
 
 Using fish fins as a model, I study how animal forms emerge and evolve,
 and how multiple tissues become integrated into novel organ structures.
