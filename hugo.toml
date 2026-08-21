@@ -3,6 +3,9 @@ defaultContentLanguage = "ja"
 defaultContentLanguageInSubdir = false
 theme = "PaperMod"
 
+[services.googleAnalytics]
+id = "G-MRG6JN61S9"
+
 [params]
   defaultTheme = "auto"
   displayFullLangName = true
