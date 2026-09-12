@@ -4,9 +4,18 @@ draft = false
 +++
 
 ## 2026
+### September 2026
+
+- **2026.9.24-25 [Upcoming]**　Gembu Abe will teach an intensive course, “Making and Remaking Form — Morphogenesis and Diversity in Limbs and Fins —,” at Hokkaido University.
+{{< space >}}
+
+### August 2026
+
+- **August 31–September 1, 2026**　Reo Soeda presented a poster entitled “Characterization of a zebrafish model of fibrodysplasia ossificans progressiva” at [the 32nd Japanese Medaka and Zebrafish Meeting](https://sites.google.com/jmzm.org/32nd-jmzm-2026/home).
+{{< space >}}
 
 ### July 2026
-- **27 July 2026 [Upcoming]**　[Gembu Abe will give a talk at the TSB Workshop at the National Institute for Basic Biology](https://sites.google.com/nibb.ac.jp/tsb-workshop-nakamura2026/program) on the functional integration of skeletal, muscular, and neural systems during the formation of twin-tail morphology.
+- **27 July 2026**　[Gembu Abe gave a talk at the TSB Workshop at the National Institute for Basic Biology](https://sites.google.com/nibb.ac.jp/tsb-workshop-nakamura2026/program) on the functional integration of skeletal, muscular, and neural systems during the formation of twin-tail morphology.
 {{< space >}}
 - This personal research website was launched.
 

@@ -5,8 +5,19 @@ draft = false
 
 ## 2026
 
+
+### 2026年9月
+
+- **2026.9.24-25 [Upcoming]**　北海道大学で集中講義「形はどのように生まれ、変わるのか ― 四肢・ヒレにみる形態形成と多様性 ―」を担当します。
+{{< space >}}
+
+### 2026年8月
+
+- **2026.8.31–9.1**　添田麗生さんが[第32回小型魚類研究会](https://sites.google.com/jmzm.org/32nd-jmzm-2026/home)において、研究成果「Characterization of a zebrafish model of fibrodysplasia ossificans progressiva」をポスター発表しました。
+{{< space >}}
+
 ### 2026年7月
-- **2026年7月27日［開催予定］**　[基礎生物学研究所のTSB Workshop](https://sites.google.com/nibb.ac.jp/tsb-workshop-nakamura2026/program)において、「新奇運動付属肢はいかに『動ける形』として成立するか：twin-tail形態にみる神経筋骨格系の機能的統合」と題して講演します。
+- **2026年7月27日**　[基礎生物学研究所のTSB Workshop](https://sites.google.com/nibb.ac.jp/tsb-workshop-nakamura2026/program)において、「新奇運動付属肢はいかに『動ける形』として成立するか：twin-tail形態にみる神経筋骨格系の機能的統合」と題して講演しました。
 {{< space >}}
 - 個人研究Webサイトを公開しました。
 
