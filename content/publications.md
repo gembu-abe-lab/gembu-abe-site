@@ -38,32 +38,37 @@ draft = false
 {{< space >}}
 
 ### Development and Evolution of Fish Fins
+1. [**A conserved Hox9–10 code underlies the early establishment of hind appendage progenitors in zebrafish and the Iberian ribbed newt**](https://doi.org/10.1073/pnas.2621291123)  
+   Nakazawa H, Urakawa K, Maeno A, Fujibayashi T, Ishizaka M, Ishizu A, Asano T, Matsubara H, Takeuchi T, Watakabe I, Higashijima S-I, Abe G and Kawamura A, 2026, *Proceedings of the National Academy of Sciences* **123**, e2621291123.  
 
-1. [**Actinotrichia-independent developmental mechanisms of spiny rays facilitate the morphological diversification of Acanthomorpha fish fins**](https://doi.org/10.1038/s41467-026-69180-y)  
+   ゼブラフィッシュとイベリアトゲイモリを用いて、Hox9–10遺伝子群が後方付属肢の形成初期に重要な役割を果たすことを示しました。ゼブラフィッシュではHoxA/D PG9–10遺伝子群の多重破壊によって腹ビレ前駆細胞が形成されず、腹ビレが完全に欠失しました。さらにイモリでもHox9–10の多重破壊によって後肢前駆細胞形成が障害されたことから、後方付属肢形成におけるHox9–10の役割が条鰭類と肉鰭類の分岐以前から保存されていた可能性を示しました。
+{{< space >}}
+
+2. [**Actinotrichia-independent developmental mechanisms of spiny rays facilitate the morphological diversification of Acanthomorpha fish fins**](https://doi.org/10.1038/s41467-026-69180-y)  
    Miyamoto K et al., 2026, *Nature Communications* **17**, 2775.  
 
    棘条と軟条の発生機構を比較し、棘条が軟条の成長を支えるアクチノトリキアに依存せずに形成されることを明らかにしました。棘条先端では前骨芽細胞が凝集し、BMPシグナルが骨形成を制御していました。こうした細胞分布や細胞外基質への依存性の違いが、棘条の成長方向を変化させ、多様な形態への進化を可能にしたと考えられます。本研究は、阿部が東北大学在籍時に研究指導に関わった宮本和英さんが中心となって進めた研究で、鳥取大学着任後は共同研究者として研究の完結と論文化を支援しました。
 {{< space >}}
 
-2. [**Anterior-posterior constraint on Hedgehog signaling by hhip in teleost fin elaboration**](https://doi.org/10.1242/dev.202526)  
+3. [**Anterior-posterior constraint on Hedgehog signaling by hhip in teleost fin elaboration**](https://doi.org/10.1242/dev.202526)  
    Tanaka Y, Okayama S, Urakawa K, Kudoh H, Ansai S, Abe G and Tamura K, 2024, *Development* **151**, dev202526.  
 
    ゼブラフィッシュの *hhip* 変異体では、胸ヒレの限局した領域で担鰭骨数が増加することを示しました。*hhip*によるHedgehogシグナルの負の制御が、胸ヒレ骨格の前後方向への拡張を制約していると考えられます。この発生上の制約が、基盤的な魚類と比べて担鰭骨数が少なく、より精緻化した真骨魚類のヒレ形態の成立に寄与した可能性を提示した研究です。本研究は、阿部が東北大学在籍時に研究指導に関わった田中祥貴さんが中心となって進めた研究で、鳥取大学着任後は共同研究者として研究の完結と論文化を支援しました。
 {{< space >}}
 
-3. [**Developmental independence of median fins from the larval fin fold revises their evolutionary origin**](https://doi.org/10.1038/s41598-022-11180-1)  
+4. [**Developmental independence of median fins from the larval fin fold revises their evolutionary origin**](https://doi.org/10.1038/s41598-022-11180-1)  
    Miyamoto K et al., 2022, *Scientific Reports* **12**, 7521.  
 
    ゼブラフィッシュの正中ヒレ形成を細胞動態の観点から再検討し、成体の正中ヒレが幼生期のfin foldの一部が単に残ることで形成されるのではなく、新たに生じたヒレ原基の成長によって形成されることを示しました。魚類正中ヒレの発生過程を明らかにするとともに、その進化的起源に関する従来モデルの見直しを提案した研究です。
 {{< space >}}
 
-4. [**Pattern of fin rays along the antero-posterior axis based on their connection to distal radials**](https://doi.org/10.1186/s40851-019-0145-z)  
+5. [**Pattern of fin rays along the antero-posterior axis based on their connection to distal radials**](https://doi.org/10.1186/s40851-019-0145-z)  
    Hamada H et al., 2019, *Zoological Letters* **5**, 30.  
 
    ゼブラフィッシュ胸ヒレの鰭条と遠位担鰭骨の連結様式を詳細に解析し、胸ヒレ骨格が前後軸に沿った三つの領域に区分できることを示しました。また、鰭条数の個体差が主に後方領域に現れることを明らかにしました。さらに、発生過程と *lhx* 遺伝子の発現解析から、鰭条と内骨格の接続パターンが、ヒレ・四肢芽の前後軸パターン形成機構と関連して形成される可能性を提示しました。
 {{< space >}}
 
-5. [**Function of FGF signaling in the developmental process of the median fin fold in zebrafish**](https://doi.org/10.1016/j.ydbio.2006.12.040).  
+6. [**Function of FGF signaling in the developmental process of the median fin fold in zebrafish**](https://doi.org/10.1016/j.ydbio.2006.12.040).  
    Abe G et al., 2007, *Developmental Biology* **304**, (1), 355-366.  
 
    ゼブラフィッシュ胚を用いて、正中ヒレ膜の初期形成におけるFGFシグナルの役割を解析しました。FGFシグナルが正中ヒレ膜の形成過程に必要であることを示し、魚類正中ヒレの発生機構と脊椎動物付属肢形成を比較するための基盤を提示しました。

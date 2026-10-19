@@ -5,7 +5,9 @@ translationKey = "home"
 +++
 
 ## News
-- **2026.9.24-25 [Upcoming]**　北海道大学で集中講義「形はどのように生まれ、変わるのか ― 四肢・ヒレにみる形態形成と多様性 ―」を担当します。
+- **2026.10.16**　共同研究による論文 [**A conserved Hox9–10 code underlies the early establishment of hind appendage progenitors in zebrafish and the Iberian ribbed newt**](https://doi.org/10.1073/pnas.2621291123) が *Proceedings of the National Academy of Sciences (PNAS)* に掲載されました。
+
+- **2026.9.24-25**　北海道大学で集中講義「形はどのように生まれ、変わるのか ― 四肢・ヒレにみる形態形成と多様性 ―」を担当しました。
 
 - **2026.8.31–9.1**　添田麗生さんが[第32回小型魚類研究会](https://sites.google.com/jmzm.org/32nd-jmzm-2026/home)において、研究成果「Characterization of a zebrafish model of fibrodysplasia ossificans progressiva」をポスター発表しました。
 

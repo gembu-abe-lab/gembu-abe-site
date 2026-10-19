@@ -36,33 +36,38 @@ A complete publication record is available through Google Scholar and researchma
 {{< space >}}
 
 ### Development and Evolution of Fish Fins
+1. [**A conserved Hox9–10 code underlies the early establishment of hind appendage progenitors in zebrafish and the Iberian ribbed newt**](https://doi.org/10.1073/pnas.2621291123)  
+   Nakazawa H, Urakawa K, Maeno A, Fujibayashi T, Ishizaka M, Ishizu A, Asano T, Matsubara H, Takeuchi T, Watakabe I, Higashijima S-I, Abe G and Kawamura A, 2026, *Proceedings of the National Academy of Sciences* **123**, e2621291123.  
 
-1. [**Actinotrichia-independent developmental mechanisms of spiny rays facilitate the morphological diversification of Acanthomorpha fish fins**](https://doi.org/10.1038/s41467-026-69180-y)  
+   Using zebrafish and the Iberian ribbed newt, this study identified a conserved early requirement for Hox9–10 genes in the establishment of hind appendage progenitors. Combined disruption of HoxA/D PG9–10 genes in zebrafish eliminated detectable pelvic-fin progenitors and resulted in complete loss of the pelvic fins. Similar disruption of Hox9–10 paralogs in the newt impaired hindlimb progenitor formation, suggesting that this developmental role predates the divergence of ray-finned and lobe-finned vertebrates.
+{{< space >}}
+
+2. [**Actinotrichia-independent developmental mechanisms of spiny rays facilitate the morphological diversification of Acanthomorpha fish fins**](https://doi.org/10.1038/s41467-026-69180-y)  
    Miyamoto K et al., 2026, *Nature Communications* **17**, 2775.  
 
    By comparing the developmental mechanisms of spines and soft rays, we discovered that spines develop independently of the actinotrichia, which support the growth of soft rays. At the tips of the spines, pre-osteoblasts gather, and bone formation is regulated by BMP signaling. These differences in cellular distribution and reliance on the extracellular matrix are believed to have influenced the direction of spine growth, allowing for the evolution of diverse morphological forms. This student-led study was primarily conducted by Kazuhide Miyamoto, whose research I helped supervise at Tohoku University. After moving to Tottori University, I continued to support the completion and publication of the work as a collaborator.
 {{< space >}}
 
-2. [**Anterior-posterior constraint on Hedgehog signaling by hhip in teleost fin elaboration**](https://doi.org/10.1242/dev.202526)  
+3. [**Anterior-posterior constraint on Hedgehog signaling by hhip in teleost fin elaboration**](https://doi.org/10.1242/dev.202526)  
    Tanaka Y, Okayama S, Urakawa K, Kudoh H, Ansai S, Abe G and Tamura K, 2024, *Development* **151**, dev202526.  
 
    We observed that zebrafish with *hhip* mutations show an increased number of radials in a specific area of the pectoral fin. We hypothesize that Hhip, which negatively regulates Hedgehog signaling, limits the anteroposterior expansion of the pectoral fin skeleton. This study suggests that these developmental constraints may have played a role in the evolution of the more refined fin morphology found in teleosts, which typically have fewer radials compared to basal fish. This student-led study was primarily conducted by Yoshitaka Tanaka, whose research I helped supervise at Tohoku University. After moving to Tottori University, I continued to support the completion and publication of the work as a collaborator.
 {{< space >}}
 
 
-3. [**Developmental independence of median fins from the larval fin fold revises their evolutionary origin**](https://doi.org/10.1038/s41598-022-11180-1)  
+4. [**Developmental independence of median fins from the larval fin fold revises their evolutionary origin**](https://doi.org/10.1038/s41598-022-11180-1)  
    Miyamoto K et al., 2022, *Scientific Reports* **12**, 7521.  
 
    This study re-examined zebrafish median fin development through cellular analyses. It demonstrated that adult median fins are not formed simply through the retention of parts of the larval fin fold, but instead develop through the growth of newly formed fin primordia. These findings clarify the developmental origin of median fins and support a revision of conventional models for their evolutionary origin.
 {{< space >}}
 
-4. [**Pattern of fin rays along the antero-posterior axis based on their connection to distal radials**](https://doi.org/10.1186/s40851-019-0145-z)  
+5. [**Pattern of fin rays along the antero-posterior axis based on their connection to distal radials**](https://doi.org/10.1186/s40851-019-0145-z)  
    Hamada H et al., 2019, *Zoological Letters* **5**, 30.  
 
    By examining the connections between fin rays and distal radials in the zebrafish pectoral fin, this study divided the fin skeleton into three regions along the anteroposterior axis. Individual variation in fin-ray number was found to occur primarily in the posterior region. Developmental observations and analyses of *lhx* gene expression further suggested that the connection patterns between fin rays and the endoskeleton are associated with anteroposterior patterning mechanisms of the fin and limb bud.
 {{< space >}}
 
-5. [**Function of FGF signaling in the developmental process of the median fin fold in zebrafish**](https://doi.org/10.1016/j.ydbio.2006.12.040)  
+6. [**Function of FGF signaling in the developmental process of the median fin fold in zebrafish**](https://doi.org/10.1016/j.ydbio.2006.12.040)  
    Abe G et al., 2007, *Developmental Biology* **304**(1), 355–366.  
 
    This study examined the role of FGF signaling during the early formation of the zebrafish median fin fold. The results demonstrated that FGF signaling is required for normal median fin-fold development. The work provided a developmental framework for comparing the formation of fish median fins with that of other vertebrate appendages.
